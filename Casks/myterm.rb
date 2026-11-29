@@ -1,6 +1,6 @@
 cask "myterm" do
-  version "1.1"
-  sha256 "97cf693fd91da875e538d857f07036e218c60ee707413c7450cf7fb3b3c2bed6"
+  version "1.2"
+  sha256 "dbbc03155facce51282acfe9cc5f45a3eaec15cfd1445ee4c96c204c1f1a67d3"
 
   url "https://github.com/GordonBeeming/myterm/releases/download/v#{version}/myterm-#{version}-aarch64.dmg"
   name "MyTerm"
