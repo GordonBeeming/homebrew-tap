@@ -1,12 +1,15 @@
 cask "myterm" do
-  version "1.7"
-  sha256 "1cde369608e741bb34659e33ed71c6f4a6503328ab0e840c177c3764cef9a760"
+  version "1.8"
+  sha256 "f2af4b7993bf4995895a8fd5932a36a0deb6be37ceea6afb0a5e55ec6a57d483"
 
   url "https://github.com/GordonBeeming/myterm/releases/download/v#{version}/myterm-#{version}-aarch64.dmg"
   name "MyTerm"
   desc "Native macOS workspaces for terminal and browser tabs"
   homepage "https://github.com/GordonBeeming/myterm"
 
+  # MyTerm updates itself, and its beta channel runs ahead of this stable cask. Homebrew then
+  # replaces the app only when the installed bundle is older than this version.
+  auto_updates true
   depends_on macos: :tahoe
   depends_on arch: :arm64
 
