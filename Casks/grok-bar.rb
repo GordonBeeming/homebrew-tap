@@ -1,6 +1,6 @@
 cask "grok-bar" do
-  version "0.2"
-  sha256 "590697ffd2c96f14b22d694bb2826df5f68ba0449d08dc0c04de4b8af2b9aa05"
+  version "0.3"
+  sha256 "648246dcb03950712edfefe1ef4d368fa1c860a1337ca867bbcdb1a3957d5467"
 
   url "https://github.com/gordonbeeming/grok-bar/releases/download/v#{version}/GrokBar-#{version}.dmg"
   name "GrokBar"
