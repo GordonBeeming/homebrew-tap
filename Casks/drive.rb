@@ -1,6 +1,6 @@
 cask "drive" do
-  version "0.0.4"
-  sha256 "0d074401afb716eb6073ef12ac718756f48f263c65adef1ac9cebb59a1dce6db"
+  version "0.0.5"
+  sha256 "1388e1b464efcdf3896c38b7d4cacb567f771f0e6191ec1bdcbe31f56307f863"
 
   url "https://github.com/GordonBeeming/drive/releases/download/v#{version}/Drive-#{version}.dmg"
   name "Drive"
@@ -32,11 +32,18 @@ cask "drive" do
   caveats <<~EOS
     Finish setting up Drive:
 
-      drive login
+      drive login --api https://<your Drive server>
       drive service install
 
     Then turn on the File Provider extension: open System Settings, go to
     Login Items & Extensions, find File Providers and enable Drive.
+
+    Drive shows in Finder once a mount is attached:
+
+      drive mount create <name>
+      drive mount attach <name> --at <path>
+
+    The full guide: https://github.com/GordonBeeming/drive/blob/main/docs/setup.md
 
     Synced files live under ~/Library/CloudStorage/Drive-<mount>. Uninstalling
     does not remove them.
