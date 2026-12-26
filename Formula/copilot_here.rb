@@ -4,26 +4,26 @@
 class CopilotHere < Formula
   desc "Run GitHub Copilot CLI in a sandboxed Docker container"
   homepage "https://github.com/GordonBeeming/copilot_here"
-  version "2026.12.26.1"
+  version "2026.12.26.2"
   license "FSL-1.1-MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.12.26.1-1f1011e/copilot_here-osx-arm64.tar.gz"
-      sha256 "f650e263e6f4007787846e6ad938b4d258334cb7505f731445a0a076877031d3"
+      url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.12.26.2-2f494cd/copilot_here-osx-arm64.tar.gz"
+      sha256 "b795019b7d81ad4704e6f0671d0d9c017ad11fb208e33ead13852f3ce854ba67"
     else
-      url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.12.26.1-1f1011e/copilot_here-osx-x64.tar.gz"
-      sha256 "5b3209f0e60b5a814c96a3a0c47267644de5410e60576feb02b2f6e8104d7237"
+      url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.12.26.2-2f494cd/copilot_here-osx-x64.tar.gz"
+      sha256 "ff2e303213632ca2e8b144b46113ed7287ae84d5f0fb6dda27e4349707961458"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.12.26.1-1f1011e/copilot_here-linux-arm64.tar.gz"
-      sha256 "6b4141e4e0e230c8c7da54a88d49f8c7fb1d501dcab1b1fc1ea15af122202c9e"
+      url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.12.26.2-2f494cd/copilot_here-linux-arm64.tar.gz"
+      sha256 "3e25c2b3eb9163f1652a4ef2876d8effd8b4f91a90c07397b412b4082c7fb09b"
     else
-      url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.12.26.1-1f1011e/copilot_here-linux-x64.tar.gz"
-      sha256 "4483742ebcc18cbdce4c9aa639bfbc3f44bc34afeba9c13d1f6d7689b7d58043"
+      url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.12.26.2-2f494cd/copilot_here-linux-x64.tar.gz"
+      sha256 "fa01b411b6bfaa4d6a505b27501d03ca56b5b4a93799eeabd149a844f50d8467"
     end
   end
 
