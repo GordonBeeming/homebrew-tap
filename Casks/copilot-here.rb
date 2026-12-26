@@ -2,16 +2,16 @@
 # frozen_string_literal: true
 
 cask "copilot-here" do
-  version "2026.10.08.1"
+  version "2026.12.26.1"
 
   on_arm do
-    url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.10.08.1-428859a/copilot_here-osx-arm64.tar.gz"
-    sha256 "f92fad4fc2403e0128d95e3760d52ac9233358e3736a4c4d78f4d834f25dfce7"
+    url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.12.26.1-1f1011e/copilot_here-osx-arm64.tar.gz"
+    sha256 "f650e263e6f4007787846e6ad938b4d258334cb7505f731445a0a076877031d3"
   end
 
   on_intel do
-    url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.10.08.1-428859a/copilot_here-osx-x64.tar.gz"
-    sha256 "9905c4326e104cf8bb86f5f0a8992f3426bf7c58b77f821ecbed6183bad3a9ce"
+    url "https://github.com/GordonBeeming/copilot_here/releases/download/cli-v2026.12.26.1-1f1011e/copilot_here-osx-x64.tar.gz"
+    sha256 "5b3209f0e60b5a814c96a3a0c47267644de5410e60576feb02b2f6e8104d7237"
   end
 
   name "copilot_here"
