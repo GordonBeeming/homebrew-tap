@@ -1,6 +1,6 @@
 cask "drive" do
-  version "0.0.7"
-  sha256 "aa7f3a51c73c9908c736cdab09b5ee24cf357122fe5e7c209abaad012d0a3489"
+  version "0.0.8"
+  sha256 "922e31bb23af7e45830eae9e3b8011c7d857eb6c0024b0903e8447049515ab48"
 
   url "https://github.com/GordonBeeming/drive/releases/download/v#{version}/Drive-#{version}.dmg"
   name "Drive"
@@ -10,16 +10,27 @@ cask "drive" do
   depends_on macos: :sequoia
 
   app "Drive.app"
+  installer script: {
+    executable: "drive-homebrew-setup.sh",
+    args:       ["prepare", staged_path.to_s, appdir.to_s, "dev.drivesync.Drive"],
+    sudo:       false,
+  }
   binary "#{appdir}/Drive.app/Contents/Helpers/drive"
 
-  postflight do
-    system_command "/usr/bin/gktool",
-                   args:         ["scan", "#{appdir}/Drive.app"],
-                   must_succeed: true
+  postflight_steps do
+    run "/bin/bash",
+        args:         ["{{staged_path}}/drive-homebrew-setup.sh", "finish", "{{staged_path}}"],
+        must_succeed: false,
+        print_stdout: true
   end
 
-  uninstall launchctl: "dev.drivesync.service",
-            quit:      "dev.drivesync.Drive"
+  uninstall early_script: {
+              executable:   "/bin/bash",
+              args:         ["#{staged_path}/drive-homebrew-setup.sh", "remove", staged_path.to_s, appdir.to_s],
+              must_succeed: false,
+              sudo:         false,
+            },
+            quit:         "dev.drivesync.Drive"
 
   zap trash: [
     "~/Library/Application Support/drive",
@@ -33,10 +44,9 @@ cask "drive" do
     Finish setting up Drive:
 
       drive login --api https://<your Drive server>
-      drive service install
 
-    Then turn on the File Provider extension: open System Settings, go to
-    Login Items & Extensions, find File Providers and enable Drive.
+    If macOS asks you to enable Drive, open System Settings, go to Login Items
+    & Extensions, and enable Drive under File Providers.
 
     Drive shows in Finder once a mount is attached:
 
