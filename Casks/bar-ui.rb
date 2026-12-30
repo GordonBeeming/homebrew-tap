@@ -1,6 +1,6 @@
 cask "bar-ui" do
-  version "0.18"
-  sha256 "56eb6c343264787bdd5de62986daa5612005a97ab07ac71fdb2bab0373bcceb5"
+  version "0.19"
+  sha256 "b277bc53f0bb7bc16b9f08f6643b9010cae3cc40e6124071c25c9c73f2f86226"
 
   url "https://github.com/gordonbeeming/bar-ui/releases/download/v#{version}/BarUI-#{version}.dmg"
   name "Bar UI"
