@@ -1,6 +1,6 @@
 cask "drive" do
-  version "0.0.9"
-  sha256 "0f6c283134c826cd3754292bf0ad56378666338b8805ffacce1f888b1cdbe60b"
+  version "0.0.10"
+  sha256 "be2995eba6a100d248dea04fb5e73e2a95481fbbf06d7fee3a7708298a347b75"
 
   url "https://github.com/GordonBeeming/drive/releases/download/v#{version}/Drive-#{version}.dmg"
   name "Drive"
